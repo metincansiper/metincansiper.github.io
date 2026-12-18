@@ -6,7 +6,7 @@ title: ScoreAnyWay – Privacy Policy · Gizlilik Politikası
 
 ## ScoreAnyWay – Privacy Policy {#en}
 
-Last updated: December 16, 2026
+Last updated: December 18, 2026
 
 ScoreAnyWay is made by Metin Can Siper ("I", "me"). This policy explains what data the game uses and why.
 
@@ -16,9 +16,9 @@ collect them, and there's no account or sign-in.
 **Ads.** The game shows ads from Google AdMob. To show and measure ads, Google may collect data from your device, such
 as its advertising identifier, IP address, approximate location, device type, how you interact with ads, and
 diagnostic data such as crashes and performance. On iPhone, the advertising identifier is used only if you allow
-tracking when asked; you can change this any time in Settings → Privacy & Security → Tracking. Players in the EU, the
-UK and some other regions are asked for consent first, and can change it from Privacy settings on the game's home
-screen. How Google uses this data is described at https://policies.google.com/technologies/partner-sites.
+tracking when asked; you can change this any time in Settings → Privacy & Security → Tracking. Players in the European
+Economic Area, the UK and Switzerland are asked for consent first, and can change it from Privacy settings on the
+game's home screen. How Google uses this data is described at https://policies.google.com/technologies/partner-sites.
 
 **Legal basis.** Where you're asked for consent (Apple's tracking prompt, and Google's consent form where the law
 requires it), the data is used on the basis of that consent, which you can withdraw at any time as described above
@@ -54,7 +54,7 @@ age, and I don't knowingly collect children's data.
 
 ## ScoreAnyWay – Gizlilik Politikası ve KVKK Aydınlatma Metni {#tr}
 
-Son güncelleme: 16 Aralık 2026
+Son güncelleme: 18 Aralık 2026
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) 10. maddesi uyarınca, ScoreAnyWay oyununda hangi
 verilerin hangi amaçla işlendiğini açıklar.
@@ -72,8 +72,8 @@ kullandığı https://policies.google.com/technologies/partner-sites?hl=tr adres
 **Toplama yöntemi ve hukuki sebep.** Veriler, oyundaki Google reklam yazılımı aracılığıyla otomatik yolla toplanır.
 iPhone'da reklam kimliği yalnızca sorulduğunda takibe izin verirseniz (açık rıza) kullanılır; bu izni Ayarlar →
 Gizlilik ve Güvenlik → Takip bölümünden istediğiniz zaman değiştirebilirsiniz. Diğer veriler, ücretsiz oyunun
-reklamlarla sunulabilmesi için meşru menfaat kapsamında işlenir. Avrupa Birliği, Birleşik Krallık ve bazı diğer
-bölgelerde önce onayınız istenir; bu onayı oyunun ana ekranındaki Gizlilik ayarları bağlantısından
+reklamlarla sunulabilmesi için meşru menfaat kapsamında işlenir. Avrupa Ekonomik Alanı, Birleşik Krallık ve
+İsviçre'de önce onayınız istenir; bu onayı oyunun ana ekranındaki Gizlilik ayarları bağlantısından
 değiştirebilirsiniz.
 
 **Saklama süresi.** Oyundan bana hiçbir veri gelmez. İlerlemeniz, ayarlarınız ve kredileriniz siz oyunu silene kadar
